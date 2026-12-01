@@ -1,0 +1,72 @@
+[
+  {
+    "path": ".github/workflows/quality-check.yml",
+    "size_bytes": 631,
+    "sha256": "8b354297de4266a5c1c613fca24f7697e8250e016a92c002f7a60f793e20f3e6"
+  },
+  {
+    "path": "AUTHORS.md",
+    "size_bytes": 550,
+    "sha256": "1bd81e00a5efd94afa2d9820880661b383bb7367f058775a3735101071d77bb7"
+  },
+  {
+    "path": "FINDINGS_SUMMARY.md",
+    "size_bytes": 745,
+    "sha256": "ad154fd3601b23b9e1de8931c77bb5da3e84f62664e135a55e7335c76163771b"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 2716,
+    "sha256": "43774d3663b2f3c9a1297979af1899cfb21df6d14b13f0d33983c82bf9d044a3"
+  },
+  {
+    "path": "SETUP.md",
+    "size_bytes": 1826,
+    "sha256": "0a6fd2983d8c05cfc8f78cee631ce12489ebca3dd455658e446178065e683afa"
+  },
+  {
+    "path": "evidence/disk_image/README_SAMPLE_IMAGE.txt",
+    "size_bytes": 301,
+    "sha256": "a676c8a06648995abc03065e9c642f3ce1be0b1937721e94d820bb73f43c91e7"
+  },
+  {
+    "path": "evidence/exports/README.md",
+    "size_bytes": 367,
+    "sha256": "c11b7742dd242b6ff2195369f8d484a968c78c4844d85372f2be5203c1bee6fc"
+  },
+  {
+    "path": "evidence/metadata/evidence_inventory.csv",
+    "size_bytes": 159,
+    "sha256": "382e532c9b269cab7f999054c8e92c83017fdd4d7fa9474d814094bca6cebed3"
+  },
+  {
+    "path": "logs/analysis_log_template.csv",
+    "size_bytes": 110,
+    "sha256": "18481dec68ef79362c2227fceaf1900acace375aca8f0b64a5561fae779d3e5a"
+  },
+  {
+    "path": "reports/forensic_report_editable.docx",
+    "size_bytes": 37958,
+    "sha256": "332321a33ea3ddd95d5b21d385a3a5cbd39c0dc19dd94aa7d1846e7daca1859e"
+  },
+  {
+    "path": "reports/forensic_report_template.md",
+    "size_bytes": 2459,
+    "sha256": "442a0361e49d913c8ea2e532f97c2bdf8b5da0a3c8d256391e405843d7461ba1"
+  },
+  {
+    "path": "screenshots/README.md",
+    "size_bytes": 691,
+    "sha256": "ee70583952c8d9af4e01ec97094733ef342cf8b88c35921e959df20fafd0bccb"
+  },
+  {
+    "path": "scripts/hash_verify.py",
+    "size_bytes": 1023,
+    "sha256": "de254b77c1d76877698956cdef2a94e33727da2ffc0ecfb4ee1e1f24f10c7145"
+  },
+  {
+    "path": "tool_notes/analysis_workflow.md",
+    "size_bytes": 989,
+    "sha256": "60536aaedd3cd70b165d4957c46fbdcc2778c813d34b30d2ec8e5ad52bfc56ac"
+  }
+]
